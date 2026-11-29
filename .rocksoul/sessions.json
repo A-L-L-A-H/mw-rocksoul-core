@@ -59,6 +59,21 @@
       "rtkTokensSaved": 0,
       "createdAt": "2026-11-27T11:47:43.897Z",
       "updatedAt": "2026-11-27T11:47:43.901Z"
+    },
+    {
+      "id": "sess_1795825386224_2tgob90z",
+      "title": "Server Session",
+      "workDir": "Z:\\repo\\mw-rocksoul-core",
+      "project": "mw-core",
+      "agentProfile": "rocksoul",
+      "model": "gemini-2.0-flash",
+      "mode": "act",
+      "status": "idle",
+      "totalTokensIn": 0,
+      "totalTokensOut": 0,
+      "rtkTokensSaved": 0,
+      "createdAt": "2026-11-28T00:23:06.224Z",
+      "updatedAt": "2026-11-28T00:23:06.226Z"
     }
   ],
   "turns": {
@@ -100,6 +115,16 @@
         "role": "user",
         "content": "Ping server session",
         "createdAt": "2026-11-27T11:47:43.901Z"
+      }
+    ],
+    "sess_1795825386224_2tgob90z": [
+      {
+        "id": "turn_sess_1795825386224_2tgob90z_1",
+        "sessionId": "sess_1795825386224_2tgob90z",
+        "seq": 1,
+        "role": "user",
+        "content": "Ping server session",
+        "createdAt": "2026-11-28T00:23:06.226Z"
       }
     ]
   }
